@@ -1,0 +1,74 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Install dependencies",
+			"type": "shell",
+			"command": "npm install",
+			"problemMatcher": [
+				"$npm"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Run Punarjanm Application",
+			"type": "shell",
+			"command": "npm run dev",
+			"problemMatcher": [
+				"$tsc"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Run Punarjanm Application",
+			"type": "shell",
+			"command": "npm run dev",
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run Punarjanm Application",
+			"type": "shell",
+			"command": "npm run dev",
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run Punarjanm Application",
+			"type": "shell",
+			"command": "npm run dev",
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run Punarjanm Application",
+			"type": "shell",
+			"command": "npm run dev",
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run Punarjanm Application",
+			"type": "shell",
+			"command": "npm run dev",
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run Punarjanm Application",
+			"type": "shell",
+			"command": "npm run dev",
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run Punarjanm Application",
+			"type": "shell",
+			"command": "npm run dev",
+			"problemMatcher": [
+				"$tsc"
+			],
+			"group": "build"
+		}
+	]
+}
